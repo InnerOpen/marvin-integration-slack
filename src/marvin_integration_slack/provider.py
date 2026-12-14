@@ -71,7 +71,7 @@ class SlackProvider(IntegrationProvider):
             payload={
                 "event_type": "entry_published",
                 "action": "send_message",
-                "args": {"text": "New: {{title}}"},
+                "args": {"text": "New: {{entryTitle}}"},
             },
         ),
     )

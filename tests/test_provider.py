@@ -114,3 +114,11 @@ def test_the_announce_recipe_posts_title_and_link_through_send_message():
     (step,) = recipe.definition["actions"]
     assert (step["action"], step["integration"]) == ("send_message", "{{slack_integration}}")
     assert step["args"]["body"] == "${entry.title}\n${entry.url}"  # run-time templates, filled when it runs
+
+
+def test_the_event_subscription_names_a_field_entry_events_carry():
+    """Marvin fills `{{name}}` from the event's data and leaves a name it doesn't know as written. An entry event carries
+    its title as `entryTitle` (this plugin can't import core to check that here)."""
+    blueprint = next(c for c in SlackProvider.content if c.kind == "event_subscription")
+    assert blueprint.payload["event_type"] == "entry_published"
+    assert blueprint.payload["args"] == {"text": "New: {{entryTitle}}"}

@@ -3,7 +3,7 @@
 A [Marvin](https://claude.ai/code) integration that posts messages to a Slack channel via an
 **incoming webhook**. Category: *notify*.
 
-Wire it to an automation — e.g. *on entry published → Slack: send message "New recipe: {{title}}"* —
+Wire it to an automation — e.g. *on entry published → Slack: send message "New recipe: {{entryTitle}}"* —
 to announce content to your team or community when you publish.
 
 ## Install

@@ -1,6 +1,6 @@
 # marvin-integration-slack
 
-A [Marvin](https://claude.ai/code) integration that posts messages to a Slack channel via an
+A [Marvin](https://github.com/InnerOpen/marvin) integration that posts messages to a Slack channel via an
 **incoming webhook**. Category: *notify*.
 
 Wire it to an automation — e.g. *on entry published → Slack: send message "New recipe: {{entryTitle}}"* —

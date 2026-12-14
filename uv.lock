@@ -34,7 +34,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "marvin-integration-slack"
-version = "0.5.1"
+version = "0.5.2"
 source = { editable = "." }
 dependencies = [
     { name = "marvin-integration-sdk" },
